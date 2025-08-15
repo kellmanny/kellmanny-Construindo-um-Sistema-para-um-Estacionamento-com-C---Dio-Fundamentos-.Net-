@@ -1,0 +1,14 @@
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\bin\Debug\net9.0\DesafioFundamentos.exe
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\bin\Debug\net9.0\DesafioFundamentos.deps.json
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\bin\Debug\net9.0\DesafioFundamentos.runtimeconfig.json
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\bin\Debug\net9.0\DesafioFundamentos.dll
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\bin\Debug\net9.0\DesafioFundamentos.pdb
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.AssemblyInfoInputs.cache
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.AssemblyInfo.cs
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.csproj.CoreCompileInputs.cache
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.dll
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\refint\DesafioFundamentos.dll
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.pdb
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\DesafioFundamentos.genruntimeconfig.cache
+G:\c# na pratica\ARRAYS E LISTAS\DesafioFundamentos\DesafioFundamentos\obj\Debug\net9.0\ref\DesafioFundamentos.dll
